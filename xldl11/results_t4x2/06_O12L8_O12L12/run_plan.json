@@ -1,0 +1,31 @@
+{
+  "variants": [
+    "O12L8",
+    "O12L12"
+  ],
+  "requested_epochs": 50,
+  "selected_epochs": 50,
+  "hours": 6.0,
+  "gpus": 2,
+  "forecasts": [
+    {
+      "variant": "O12L8",
+      "gpus": 2,
+      "seconds_per_epoch": 19.499284211000003,
+      "projected_hours_50": 0.2708233918194445,
+      "projected_hours_100": 0.541646783638889
+    },
+    {
+      "variant": "O12L12",
+      "gpus": 2,
+      "seconds_per_epoch": 17.76233021599998,
+      "projected_hours_50": 0.24669903077777752,
+      "projected_hours_100": 0.49339806155555505
+    }
+  ],
+  "state": "complete",
+  "completed_epochs": {
+    "O12L8": 50,
+    "O12L12": 50
+  }
+}

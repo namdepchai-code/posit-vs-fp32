@@ -1,0 +1,1301 @@
+﻿variant,epoch,true,predicted,count
+FP32,50,T-shirt/top,T-shirt/top,833
+FP32,50,T-shirt/top,Trouser,0
+FP32,50,T-shirt/top,Pullover,23
+FP32,50,T-shirt/top,Dress,14
+FP32,50,T-shirt/top,Coat,3
+FP32,50,T-shirt/top,Sandal,1
+FP32,50,T-shirt/top,Shirt,118
+FP32,50,T-shirt/top,Sneaker,0
+FP32,50,T-shirt/top,Bag,8
+FP32,50,T-shirt/top,Ankle boot,0
+FP32,50,Trouser,T-shirt/top,0
+FP32,50,Trouser,Trouser,975
+FP32,50,Trouser,Pullover,1
+FP32,50,Trouser,Dress,11
+FP32,50,Trouser,Coat,4
+FP32,50,Trouser,Sandal,0
+FP32,50,Trouser,Shirt,7
+FP32,50,Trouser,Sneaker,0
+FP32,50,Trouser,Bag,2
+FP32,50,Trouser,Ankle boot,0
+FP32,50,Pullover,T-shirt/top,15
+FP32,50,Pullover,Trouser,0
+FP32,50,Pullover,Pullover,872
+FP32,50,Pullover,Dress,8
+FP32,50,Pullover,Coat,46
+FP32,50,Pullover,Sandal,0
+FP32,50,Pullover,Shirt,56
+FP32,50,Pullover,Sneaker,0
+FP32,50,Pullover,Bag,3
+FP32,50,Pullover,Ankle boot,0
+FP32,50,Dress,T-shirt/top,22
+FP32,50,Dress,Trouser,6
+FP32,50,Dress,Pullover,18
+FP32,50,Dress,Dress,886
+FP32,50,Dress,Coat,25
+FP32,50,Dress,Sandal,0
+FP32,50,Dress,Shirt,38
+FP32,50,Dress,Sneaker,0
+FP32,50,Dress,Bag,4
+FP32,50,Dress,Ankle boot,1
+FP32,50,Coat,T-shirt/top,1
+FP32,50,Coat,Trouser,1
+FP32,50,Coat,Pullover,90
+FP32,50,Coat,Dress,27
+FP32,50,Coat,Coat,828
+FP32,50,Coat,Sandal,0
+FP32,50,Coat,Shirt,52
+FP32,50,Coat,Sneaker,0
+FP32,50,Coat,Bag,0
+FP32,50,Coat,Ankle boot,1
+FP32,50,Sandal,T-shirt/top,1
+FP32,50,Sandal,Trouser,1
+FP32,50,Sandal,Pullover,0
+FP32,50,Sandal,Dress,0
+FP32,50,Sandal,Coat,0
+FP32,50,Sandal,Sandal,959
+FP32,50,Sandal,Shirt,0
+FP32,50,Sandal,Sneaker,25
+FP32,50,Sandal,Bag,1
+FP32,50,Sandal,Ankle boot,13
+FP32,50,Shirt,T-shirt/top,131
+FP32,50,Shirt,Trouser,3
+FP32,50,Shirt,Pullover,74
+FP32,50,Shirt,Dress,15
+FP32,50,Shirt,Coat,69
+FP32,50,Shirt,Sandal,0
+FP32,50,Shirt,Shirt,693
+FP32,50,Shirt,Sneaker,0
+FP32,50,Shirt,Bag,15
+FP32,50,Shirt,Ankle boot,0
+FP32,50,Sneaker,T-shirt/top,0
+FP32,50,Sneaker,Trouser,0
+FP32,50,Sneaker,Pullover,0
+FP32,50,Sneaker,Dress,0
+FP32,50,Sneaker,Coat,1
+FP32,50,Sneaker,Sandal,4
+FP32,50,Sneaker,Shirt,0
+FP32,50,Sneaker,Sneaker,972
+FP32,50,Sneaker,Bag,1
+FP32,50,Sneaker,Ankle boot,22
+FP32,50,Bag,T-shirt/top,3
+FP32,50,Bag,Trouser,2
+FP32,50,Bag,Pullover,6
+FP32,50,Bag,Dress,2
+FP32,50,Bag,Coat,0
+FP32,50,Bag,Sandal,2
+FP32,50,Bag,Shirt,5
+FP32,50,Bag,Sneaker,3
+FP32,50,Bag,Bag,976
+FP32,50,Bag,Ankle boot,1
+FP32,50,Ankle boot,T-shirt/top,1
+FP32,50,Ankle boot,Trouser,0
+FP32,50,Ankle boot,Pullover,0
+FP32,50,Ankle boot,Dress,0
+FP32,50,Ankle boot,Coat,0
+FP32,50,Ankle boot,Sandal,3
+FP32,50,Ankle boot,Shirt,0
+FP32,50,Ankle boot,Sneaker,36
+FP32,50,Ankle boot,Bag,0
+FP32,50,Ankle boot,Ankle boot,960
+P16E1,50,T-shirt/top,T-shirt/top,855
+P16E1,50,T-shirt/top,Trouser,0
+P16E1,50,T-shirt/top,Pullover,21
+P16E1,50,T-shirt/top,Dress,11
+P16E1,50,T-shirt/top,Coat,3
+P16E1,50,T-shirt/top,Sandal,1
+P16E1,50,T-shirt/top,Shirt,102
+P16E1,50,T-shirt/top,Sneaker,0
+P16E1,50,T-shirt/top,Bag,7
+P16E1,50,T-shirt/top,Ankle boot,0
+P16E1,50,Trouser,T-shirt/top,3
+P16E1,50,Trouser,Trouser,976
+P16E1,50,Trouser,Pullover,0
+P16E1,50,Trouser,Dress,10
+P16E1,50,Trouser,Coat,5
+P16E1,50,Trouser,Sandal,0
+P16E1,50,Trouser,Shirt,4
+P16E1,50,Trouser,Sneaker,0
+P16E1,50,Trouser,Bag,2
+P16E1,50,Trouser,Ankle boot,0
+P16E1,50,Pullover,T-shirt/top,21
+P16E1,50,Pullover,Trouser,1
+P16E1,50,Pullover,Pullover,874
+P16E1,50,Pullover,Dress,13
+P16E1,50,Pullover,Coat,45
+P16E1,50,Pullover,Sandal,0
+P16E1,50,Pullover,Shirt,46
+P16E1,50,Pullover,Sneaker,0
+P16E1,50,Pullover,Bag,0
+P16E1,50,Pullover,Ankle boot,0
+P16E1,50,Dress,T-shirt/top,43
+P16E1,50,Dress,Trouser,4
+P16E1,50,Dress,Pullover,12
+P16E1,50,Dress,Dress,875
+P16E1,50,Dress,Coat,27
+P16E1,50,Dress,Sandal,0
+P16E1,50,Dress,Shirt,37
+P16E1,50,Dress,Sneaker,0
+P16E1,50,Dress,Bag,2
+P16E1,50,Dress,Ankle boot,0
+P16E1,50,Coat,T-shirt/top,0
+P16E1,50,Coat,Trouser,1
+P16E1,50,Coat,Pullover,88
+P16E1,50,Coat,Dress,27
+P16E1,50,Coat,Coat,830
+P16E1,50,Coat,Sandal,0
+P16E1,50,Coat,Shirt,52
+P16E1,50,Coat,Sneaker,0
+P16E1,50,Coat,Bag,2
+P16E1,50,Coat,Ankle boot,0
+P16E1,50,Sandal,T-shirt/top,1
+P16E1,50,Sandal,Trouser,0
+P16E1,50,Sandal,Pullover,0
+P16E1,50,Sandal,Dress,1
+P16E1,50,Sandal,Coat,0
+P16E1,50,Sandal,Sandal,974
+P16E1,50,Sandal,Shirt,0
+P16E1,50,Sandal,Sneaker,17
+P16E1,50,Sandal,Bag,1
+P16E1,50,Sandal,Ankle boot,6
+P16E1,50,Shirt,T-shirt/top,130
+P16E1,50,Shirt,Trouser,3
+P16E1,50,Shirt,Pullover,79
+P16E1,50,Shirt,Dress,19
+P16E1,50,Shirt,Coat,84
+P16E1,50,Shirt,Sandal,0
+P16E1,50,Shirt,Shirt,675
+P16E1,50,Shirt,Sneaker,0
+P16E1,50,Shirt,Bag,10
+P16E1,50,Shirt,Ankle boot,0
+P16E1,50,Sneaker,T-shirt/top,0
+P16E1,50,Sneaker,Trouser,0
+P16E1,50,Sneaker,Pullover,0
+P16E1,50,Sneaker,Dress,0
+P16E1,50,Sneaker,Coat,0
+P16E1,50,Sneaker,Sandal,12
+P16E1,50,Sneaker,Shirt,0
+P16E1,50,Sneaker,Sneaker,958
+P16E1,50,Sneaker,Bag,0
+P16E1,50,Sneaker,Ankle boot,30
+P16E1,50,Bag,T-shirt/top,6
+P16E1,50,Bag,Trouser,1
+P16E1,50,Bag,Pullover,3
+P16E1,50,Bag,Dress,2
+P16E1,50,Bag,Coat,1
+P16E1,50,Bag,Sandal,3
+P16E1,50,Bag,Shirt,3
+P16E1,50,Bag,Sneaker,3
+P16E1,50,Bag,Bag,977
+P16E1,50,Bag,Ankle boot,1
+P16E1,50,Ankle boot,T-shirt/top,0
+P16E1,50,Ankle boot,Trouser,0
+P16E1,50,Ankle boot,Pullover,0
+P16E1,50,Ankle boot,Dress,0
+P16E1,50,Ankle boot,Coat,0
+P16E1,50,Ankle boot,Sandal,6
+P16E1,50,Ankle boot,Shirt,1
+P16E1,50,Ankle boot,Sneaker,26
+P16E1,50,Ankle boot,Bag,0
+P16E1,50,Ankle boot,Ankle boot,967
+P12E1,50,T-shirt/top,T-shirt/top,824
+P12E1,50,T-shirt/top,Trouser,0
+P12E1,50,T-shirt/top,Pullover,24
+P12E1,50,T-shirt/top,Dress,15
+P12E1,50,T-shirt/top,Coat,7
+P12E1,50,T-shirt/top,Sandal,0
+P12E1,50,T-shirt/top,Shirt,123
+P12E1,50,T-shirt/top,Sneaker,0
+P12E1,50,T-shirt/top,Bag,7
+P12E1,50,T-shirt/top,Ankle boot,0
+P12E1,50,Trouser,T-shirt/top,1
+P12E1,50,Trouser,Trouser,981
+P12E1,50,Trouser,Pullover,0
+P12E1,50,Trouser,Dress,13
+P12E1,50,Trouser,Coat,2
+P12E1,50,Trouser,Sandal,0
+P12E1,50,Trouser,Shirt,1
+P12E1,50,Trouser,Sneaker,0
+P12E1,50,Trouser,Bag,2
+P12E1,50,Trouser,Ankle boot,0
+P12E1,50,Pullover,T-shirt/top,12
+P12E1,50,Pullover,Trouser,1
+P12E1,50,Pullover,Pullover,860
+P12E1,50,Pullover,Dress,8
+P12E1,50,Pullover,Coat,36
+P12E1,50,Pullover,Sandal,0
+P12E1,50,Pullover,Shirt,81
+P12E1,50,Pullover,Sneaker,0
+P12E1,50,Pullover,Bag,2
+P12E1,50,Pullover,Ankle boot,0
+P12E1,50,Dress,T-shirt/top,20
+P12E1,50,Dress,Trouser,17
+P12E1,50,Dress,Pullover,12
+P12E1,50,Dress,Dress,881
+P12E1,50,Dress,Coat,32
+P12E1,50,Dress,Sandal,0
+P12E1,50,Dress,Shirt,36
+P12E1,50,Dress,Sneaker,0
+P12E1,50,Dress,Bag,2
+P12E1,50,Dress,Ankle boot,0
+P12E1,50,Coat,T-shirt/top,2
+P12E1,50,Coat,Trouser,2
+P12E1,50,Coat,Pullover,109
+P12E1,50,Coat,Dress,28
+P12E1,50,Coat,Coat,782
+P12E1,50,Coat,Sandal,0
+P12E1,50,Coat,Shirt,76
+P12E1,50,Coat,Sneaker,0
+P12E1,50,Coat,Bag,1
+P12E1,50,Coat,Ankle boot,0
+P12E1,50,Sandal,T-shirt/top,0
+P12E1,50,Sandal,Trouser,0
+P12E1,50,Sandal,Pullover,0
+P12E1,50,Sandal,Dress,0
+P12E1,50,Sandal,Coat,0
+P12E1,50,Sandal,Sandal,972
+P12E1,50,Sandal,Shirt,0
+P12E1,50,Sandal,Sneaker,15
+P12E1,50,Sandal,Bag,1
+P12E1,50,Sandal,Ankle boot,12
+P12E1,50,Shirt,T-shirt/top,115
+P12E1,50,Shirt,Trouser,1
+P12E1,50,Shirt,Pullover,68
+P12E1,50,Shirt,Dress,18
+P12E1,50,Shirt,Coat,44
+P12E1,50,Shirt,Sandal,0
+P12E1,50,Shirt,Shirt,746
+P12E1,50,Shirt,Sneaker,0
+P12E1,50,Shirt,Bag,8
+P12E1,50,Shirt,Ankle boot,0
+P12E1,50,Sneaker,T-shirt/top,0
+P12E1,50,Sneaker,Trouser,0
+P12E1,50,Sneaker,Pullover,0
+P12E1,50,Sneaker,Dress,0
+P12E1,50,Sneaker,Coat,0
+P12E1,50,Sneaker,Sandal,9
+P12E1,50,Sneaker,Shirt,0
+P12E1,50,Sneaker,Sneaker,955
+P12E1,50,Sneaker,Bag,1
+P12E1,50,Sneaker,Ankle boot,35
+P12E1,50,Bag,T-shirt/top,2
+P12E1,50,Bag,Trouser,2
+P12E1,50,Bag,Pullover,2
+P12E1,50,Bag,Dress,5
+P12E1,50,Bag,Coat,1
+P12E1,50,Bag,Sandal,2
+P12E1,50,Bag,Shirt,9
+P12E1,50,Bag,Sneaker,4
+P12E1,50,Bag,Bag,973
+P12E1,50,Bag,Ankle boot,0
+P12E1,50,Ankle boot,T-shirt/top,0
+P12E1,50,Ankle boot,Trouser,0
+P12E1,50,Ankle boot,Pullover,0
+P12E1,50,Ankle boot,Dress,1
+P12E1,50,Ankle boot,Coat,0
+P12E1,50,Ankle boot,Sandal,5
+P12E1,50,Ankle boot,Shirt,1
+P12E1,50,Ankle boot,Sneaker,28
+P12E1,50,Ankle boot,Bag,0
+P12E1,50,Ankle boot,Ankle boot,965
+P10E1,50,T-shirt/top,T-shirt/top,864
+P10E1,50,T-shirt/top,Trouser,1
+P10E1,50,T-shirt/top,Pullover,17
+P10E1,50,T-shirt/top,Dress,23
+P10E1,50,T-shirt/top,Coat,3
+P10E1,50,T-shirt/top,Sandal,3
+P10E1,50,T-shirt/top,Shirt,82
+P10E1,50,T-shirt/top,Sneaker,0
+P10E1,50,T-shirt/top,Bag,7
+P10E1,50,T-shirt/top,Ankle boot,0
+P10E1,50,Trouser,T-shirt/top,2
+P10E1,50,Trouser,Trouser,971
+P10E1,50,Trouser,Pullover,1
+P10E1,50,Trouser,Dress,18
+P10E1,50,Trouser,Coat,4
+P10E1,50,Trouser,Sandal,0
+P10E1,50,Trouser,Shirt,2
+P10E1,50,Trouser,Sneaker,0
+P10E1,50,Trouser,Bag,2
+P10E1,50,Trouser,Ankle boot,0
+P10E1,50,Pullover,T-shirt/top,18
+P10E1,50,Pullover,Trouser,2
+P10E1,50,Pullover,Pullover,826
+P10E1,50,Pullover,Dress,9
+P10E1,50,Pullover,Coat,63
+P10E1,50,Pullover,Sandal,0
+P10E1,50,Pullover,Shirt,77
+P10E1,50,Pullover,Sneaker,0
+P10E1,50,Pullover,Bag,5
+P10E1,50,Pullover,Ankle boot,0
+P10E1,50,Dress,T-shirt/top,33
+P10E1,50,Dress,Trouser,10
+P10E1,50,Dress,Pullover,16
+P10E1,50,Dress,Dress,885
+P10E1,50,Dress,Coat,20
+P10E1,50,Dress,Sandal,0
+P10E1,50,Dress,Shirt,32
+P10E1,50,Dress,Sneaker,0
+P10E1,50,Dress,Bag,3
+P10E1,50,Dress,Ankle boot,1
+P10E1,50,Coat,T-shirt/top,1
+P10E1,50,Coat,Trouser,1
+P10E1,50,Coat,Pullover,91
+P10E1,50,Coat,Dress,29
+P10E1,50,Coat,Coat,805
+P10E1,50,Coat,Sandal,0
+P10E1,50,Coat,Shirt,71
+P10E1,50,Coat,Sneaker,0
+P10E1,50,Coat,Bag,2
+P10E1,50,Coat,Ankle boot,0
+P10E1,50,Sandal,T-shirt/top,1
+P10E1,50,Sandal,Trouser,0
+P10E1,50,Sandal,Pullover,0
+P10E1,50,Sandal,Dress,1
+P10E1,50,Sandal,Coat,0
+P10E1,50,Sandal,Sandal,960
+P10E1,50,Sandal,Shirt,0
+P10E1,50,Sandal,Sneaker,20
+P10E1,50,Sandal,Bag,1
+P10E1,50,Sandal,Ankle boot,17
+P10E1,50,Shirt,T-shirt/top,174
+P10E1,50,Shirt,Trouser,3
+P10E1,50,Shirt,Pullover,84
+P10E1,50,Shirt,Dress,26
+P10E1,50,Shirt,Coat,79
+P10E1,50,Shirt,Sandal,1
+P10E1,50,Shirt,Shirt,617
+P10E1,50,Shirt,Sneaker,0
+P10E1,50,Shirt,Bag,16
+P10E1,50,Shirt,Ankle boot,0
+P10E1,50,Sneaker,T-shirt/top,0
+P10E1,50,Sneaker,Trouser,0
+P10E1,50,Sneaker,Pullover,0
+P10E1,50,Sneaker,Dress,0
+P10E1,50,Sneaker,Coat,0
+P10E1,50,Sneaker,Sandal,22
+P10E1,50,Sneaker,Shirt,0
+P10E1,50,Sneaker,Sneaker,944
+P10E1,50,Sneaker,Bag,0
+P10E1,50,Sneaker,Ankle boot,34
+P10E1,50,Bag,T-shirt/top,3
+P10E1,50,Bag,Trouser,2
+P10E1,50,Bag,Pullover,6
+P10E1,50,Bag,Dress,4
+P10E1,50,Bag,Coat,2
+P10E1,50,Bag,Sandal,4
+P10E1,50,Bag,Shirt,1
+P10E1,50,Bag,Sneaker,5
+P10E1,50,Bag,Bag,973
+P10E1,50,Bag,Ankle boot,0
+P10E1,50,Ankle boot,T-shirt/top,0
+P10E1,50,Ankle boot,Trouser,0
+P10E1,50,Ankle boot,Pullover,1
+P10E1,50,Ankle boot,Dress,0
+P10E1,50,Ankle boot,Coat,0
+P10E1,50,Ankle boot,Sandal,4
+P10E1,50,Ankle boot,Shirt,0
+P10E1,50,Ankle boot,Sneaker,42
+P10E1,50,Ankle boot,Bag,0
+P10E1,50,Ankle boot,Ankle boot,953
+P8E0,50,T-shirt/top,T-shirt/top,0
+P8E0,50,T-shirt/top,Trouser,0
+P8E0,50,T-shirt/top,Pullover,0
+P8E0,50,T-shirt/top,Dress,0
+P8E0,50,T-shirt/top,Coat,0
+P8E0,50,T-shirt/top,Sandal,1000
+P8E0,50,T-shirt/top,Shirt,0
+P8E0,50,T-shirt/top,Sneaker,0
+P8E0,50,T-shirt/top,Bag,0
+P8E0,50,T-shirt/top,Ankle boot,0
+P8E0,50,Trouser,T-shirt/top,0
+P8E0,50,Trouser,Trouser,0
+P8E0,50,Trouser,Pullover,0
+P8E0,50,Trouser,Dress,0
+P8E0,50,Trouser,Coat,0
+P8E0,50,Trouser,Sandal,1000
+P8E0,50,Trouser,Shirt,0
+P8E0,50,Trouser,Sneaker,0
+P8E0,50,Trouser,Bag,0
+P8E0,50,Trouser,Ankle boot,0
+P8E0,50,Pullover,T-shirt/top,0
+P8E0,50,Pullover,Trouser,0
+P8E0,50,Pullover,Pullover,0
+P8E0,50,Pullover,Dress,0
+P8E0,50,Pullover,Coat,0
+P8E0,50,Pullover,Sandal,1000
+P8E0,50,Pullover,Shirt,0
+P8E0,50,Pullover,Sneaker,0
+P8E0,50,Pullover,Bag,0
+P8E0,50,Pullover,Ankle boot,0
+P8E0,50,Dress,T-shirt/top,0
+P8E0,50,Dress,Trouser,0
+P8E0,50,Dress,Pullover,0
+P8E0,50,Dress,Dress,0
+P8E0,50,Dress,Coat,0
+P8E0,50,Dress,Sandal,1000
+P8E0,50,Dress,Shirt,0
+P8E0,50,Dress,Sneaker,0
+P8E0,50,Dress,Bag,0
+P8E0,50,Dress,Ankle boot,0
+P8E0,50,Coat,T-shirt/top,0
+P8E0,50,Coat,Trouser,0
+P8E0,50,Coat,Pullover,0
+P8E0,50,Coat,Dress,0
+P8E0,50,Coat,Coat,0
+P8E0,50,Coat,Sandal,1000
+P8E0,50,Coat,Shirt,0
+P8E0,50,Coat,Sneaker,0
+P8E0,50,Coat,Bag,0
+P8E0,50,Coat,Ankle boot,0
+P8E0,50,Sandal,T-shirt/top,0
+P8E0,50,Sandal,Trouser,0
+P8E0,50,Sandal,Pullover,0
+P8E0,50,Sandal,Dress,0
+P8E0,50,Sandal,Coat,0
+P8E0,50,Sandal,Sandal,1000
+P8E0,50,Sandal,Shirt,0
+P8E0,50,Sandal,Sneaker,0
+P8E0,50,Sandal,Bag,0
+P8E0,50,Sandal,Ankle boot,0
+P8E0,50,Shirt,T-shirt/top,0
+P8E0,50,Shirt,Trouser,0
+P8E0,50,Shirt,Pullover,0
+P8E0,50,Shirt,Dress,0
+P8E0,50,Shirt,Coat,0
+P8E0,50,Shirt,Sandal,1000
+P8E0,50,Shirt,Shirt,0
+P8E0,50,Shirt,Sneaker,0
+P8E0,50,Shirt,Bag,0
+P8E0,50,Shirt,Ankle boot,0
+P8E0,50,Sneaker,T-shirt/top,0
+P8E0,50,Sneaker,Trouser,0
+P8E0,50,Sneaker,Pullover,0
+P8E0,50,Sneaker,Dress,0
+P8E0,50,Sneaker,Coat,0
+P8E0,50,Sneaker,Sandal,1000
+P8E0,50,Sneaker,Shirt,0
+P8E0,50,Sneaker,Sneaker,0
+P8E0,50,Sneaker,Bag,0
+P8E0,50,Sneaker,Ankle boot,0
+P8E0,50,Bag,T-shirt/top,0
+P8E0,50,Bag,Trouser,0
+P8E0,50,Bag,Pullover,0
+P8E0,50,Bag,Dress,0
+P8E0,50,Bag,Coat,0
+P8E0,50,Bag,Sandal,1000
+P8E0,50,Bag,Shirt,0
+P8E0,50,Bag,Sneaker,0
+P8E0,50,Bag,Bag,0
+P8E0,50,Bag,Ankle boot,0
+P8E0,50,Ankle boot,T-shirt/top,0
+P8E0,50,Ankle boot,Trouser,0
+P8E0,50,Ankle boot,Pullover,0
+P8E0,50,Ankle boot,Dress,0
+P8E0,50,Ankle boot,Coat,0
+P8E0,50,Ankle boot,Sandal,1000
+P8E0,50,Ankle boot,Shirt,0
+P8E0,50,Ankle boot,Sneaker,0
+P8E0,50,Ankle boot,Bag,0
+P8E0,50,Ankle boot,Ankle boot,0
+Q-P10E1,50,T-shirt/top,T-shirt/top,881
+Q-P10E1,50,T-shirt/top,Trouser,3
+Q-P10E1,50,T-shirt/top,Pullover,15
+Q-P10E1,50,T-shirt/top,Dress,21
+Q-P10E1,50,T-shirt/top,Coat,4
+Q-P10E1,50,T-shirt/top,Sandal,4
+Q-P10E1,50,T-shirt/top,Shirt,66
+Q-P10E1,50,T-shirt/top,Sneaker,0
+Q-P10E1,50,T-shirt/top,Bag,6
+Q-P10E1,50,T-shirt/top,Ankle boot,0
+Q-P10E1,50,Trouser,T-shirt/top,5
+Q-P10E1,50,Trouser,Trouser,967
+Q-P10E1,50,Trouser,Pullover,1
+Q-P10E1,50,Trouser,Dress,21
+Q-P10E1,50,Trouser,Coat,1
+Q-P10E1,50,Trouser,Sandal,0
+Q-P10E1,50,Trouser,Shirt,3
+Q-P10E1,50,Trouser,Sneaker,0
+Q-P10E1,50,Trouser,Bag,2
+Q-P10E1,50,Trouser,Ankle boot,0
+Q-P10E1,50,Pullover,T-shirt/top,14
+Q-P10E1,50,Pullover,Trouser,1
+Q-P10E1,50,Pullover,Pullover,852
+Q-P10E1,50,Pullover,Dress,10
+Q-P10E1,50,Pullover,Coat,57
+Q-P10E1,50,Pullover,Sandal,1
+Q-P10E1,50,Pullover,Shirt,58
+Q-P10E1,50,Pullover,Sneaker,0
+Q-P10E1,50,Pullover,Bag,7
+Q-P10E1,50,Pullover,Ankle boot,0
+Q-P10E1,50,Dress,T-shirt/top,37
+Q-P10E1,50,Dress,Trouser,4
+Q-P10E1,50,Dress,Pullover,16
+Q-P10E1,50,Dress,Dress,905
+Q-P10E1,50,Dress,Coat,14
+Q-P10E1,50,Dress,Sandal,0
+Q-P10E1,50,Dress,Shirt,18
+Q-P10E1,50,Dress,Sneaker,0
+Q-P10E1,50,Dress,Bag,6
+Q-P10E1,50,Dress,Ankle boot,0
+Q-P10E1,50,Coat,T-shirt/top,1
+Q-P10E1,50,Coat,Trouser,2
+Q-P10E1,50,Coat,Pullover,127
+Q-P10E1,50,Coat,Dress,49
+Q-P10E1,50,Coat,Coat,769
+Q-P10E1,50,Coat,Sandal,0
+Q-P10E1,50,Coat,Shirt,49
+Q-P10E1,50,Coat,Sneaker,0
+Q-P10E1,50,Coat,Bag,3
+Q-P10E1,50,Coat,Ankle boot,0
+Q-P10E1,50,Sandal,T-shirt/top,0
+Q-P10E1,50,Sandal,Trouser,0
+Q-P10E1,50,Sandal,Pullover,0
+Q-P10E1,50,Sandal,Dress,0
+Q-P10E1,50,Sandal,Coat,0
+Q-P10E1,50,Sandal,Sandal,960
+Q-P10E1,50,Sandal,Shirt,0
+Q-P10E1,50,Sandal,Sneaker,29
+Q-P10E1,50,Sandal,Bag,2
+Q-P10E1,50,Sandal,Ankle boot,9
+Q-P10E1,50,Shirt,T-shirt/top,202
+Q-P10E1,50,Shirt,Trouser,2
+Q-P10E1,50,Shirt,Pullover,95
+Q-P10E1,50,Shirt,Dress,30
+Q-P10E1,50,Shirt,Coat,83
+Q-P10E1,50,Shirt,Sandal,0
+Q-P10E1,50,Shirt,Shirt,572
+Q-P10E1,50,Shirt,Sneaker,0
+Q-P10E1,50,Shirt,Bag,16
+Q-P10E1,50,Shirt,Ankle boot,0
+Q-P10E1,50,Sneaker,T-shirt/top,0
+Q-P10E1,50,Sneaker,Trouser,0
+Q-P10E1,50,Sneaker,Pullover,0
+Q-P10E1,50,Sneaker,Dress,0
+Q-P10E1,50,Sneaker,Coat,0
+Q-P10E1,50,Sneaker,Sandal,15
+Q-P10E1,50,Sneaker,Shirt,0
+Q-P10E1,50,Sneaker,Sneaker,959
+Q-P10E1,50,Sneaker,Bag,1
+Q-P10E1,50,Sneaker,Ankle boot,25
+Q-P10E1,50,Bag,T-shirt/top,3
+Q-P10E1,50,Bag,Trouser,2
+Q-P10E1,50,Bag,Pullover,3
+Q-P10E1,50,Bag,Dress,3
+Q-P10E1,50,Bag,Coat,2
+Q-P10E1,50,Bag,Sandal,2
+Q-P10E1,50,Bag,Shirt,2
+Q-P10E1,50,Bag,Sneaker,6
+Q-P10E1,50,Bag,Bag,977
+Q-P10E1,50,Bag,Ankle boot,0
+Q-P10E1,50,Ankle boot,T-shirt/top,1
+Q-P10E1,50,Ankle boot,Trouser,0
+Q-P10E1,50,Ankle boot,Pullover,0
+Q-P10E1,50,Ankle boot,Dress,0
+Q-P10E1,50,Ankle boot,Coat,0
+Q-P10E1,50,Ankle boot,Sandal,8
+Q-P10E1,50,Ankle boot,Shirt,0
+Q-P10E1,50,Ankle boot,Sneaker,54
+Q-P10E1,50,Ankle boot,Bag,0
+Q-P10E1,50,Ankle boot,Ankle boot,937
+Q-P8E0,50,T-shirt/top,T-shirt/top,0
+Q-P8E0,50,T-shirt/top,Trouser,1000
+Q-P8E0,50,T-shirt/top,Pullover,0
+Q-P8E0,50,T-shirt/top,Dress,0
+Q-P8E0,50,T-shirt/top,Coat,0
+Q-P8E0,50,T-shirt/top,Sandal,0
+Q-P8E0,50,T-shirt/top,Shirt,0
+Q-P8E0,50,T-shirt/top,Sneaker,0
+Q-P8E0,50,T-shirt/top,Bag,0
+Q-P8E0,50,T-shirt/top,Ankle boot,0
+Q-P8E0,50,Trouser,T-shirt/top,0
+Q-P8E0,50,Trouser,Trouser,1000
+Q-P8E0,50,Trouser,Pullover,0
+Q-P8E0,50,Trouser,Dress,0
+Q-P8E0,50,Trouser,Coat,0
+Q-P8E0,50,Trouser,Sandal,0
+Q-P8E0,50,Trouser,Shirt,0
+Q-P8E0,50,Trouser,Sneaker,0
+Q-P8E0,50,Trouser,Bag,0
+Q-P8E0,50,Trouser,Ankle boot,0
+Q-P8E0,50,Pullover,T-shirt/top,0
+Q-P8E0,50,Pullover,Trouser,1000
+Q-P8E0,50,Pullover,Pullover,0
+Q-P8E0,50,Pullover,Dress,0
+Q-P8E0,50,Pullover,Coat,0
+Q-P8E0,50,Pullover,Sandal,0
+Q-P8E0,50,Pullover,Shirt,0
+Q-P8E0,50,Pullover,Sneaker,0
+Q-P8E0,50,Pullover,Bag,0
+Q-P8E0,50,Pullover,Ankle boot,0
+Q-P8E0,50,Dress,T-shirt/top,0
+Q-P8E0,50,Dress,Trouser,1000
+Q-P8E0,50,Dress,Pullover,0
+Q-P8E0,50,Dress,Dress,0
+Q-P8E0,50,Dress,Coat,0
+Q-P8E0,50,Dress,Sandal,0
+Q-P8E0,50,Dress,Shirt,0
+Q-P8E0,50,Dress,Sneaker,0
+Q-P8E0,50,Dress,Bag,0
+Q-P8E0,50,Dress,Ankle boot,0
+Q-P8E0,50,Coat,T-shirt/top,0
+Q-P8E0,50,Coat,Trouser,1000
+Q-P8E0,50,Coat,Pullover,0
+Q-P8E0,50,Coat,Dress,0
+Q-P8E0,50,Coat,Coat,0
+Q-P8E0,50,Coat,Sandal,0
+Q-P8E0,50,Coat,Shirt,0
+Q-P8E0,50,Coat,Sneaker,0
+Q-P8E0,50,Coat,Bag,0
+Q-P8E0,50,Coat,Ankle boot,0
+Q-P8E0,50,Sandal,T-shirt/top,0
+Q-P8E0,50,Sandal,Trouser,1000
+Q-P8E0,50,Sandal,Pullover,0
+Q-P8E0,50,Sandal,Dress,0
+Q-P8E0,50,Sandal,Coat,0
+Q-P8E0,50,Sandal,Sandal,0
+Q-P8E0,50,Sandal,Shirt,0
+Q-P8E0,50,Sandal,Sneaker,0
+Q-P8E0,50,Sandal,Bag,0
+Q-P8E0,50,Sandal,Ankle boot,0
+Q-P8E0,50,Shirt,T-shirt/top,0
+Q-P8E0,50,Shirt,Trouser,1000
+Q-P8E0,50,Shirt,Pullover,0
+Q-P8E0,50,Shirt,Dress,0
+Q-P8E0,50,Shirt,Coat,0
+Q-P8E0,50,Shirt,Sandal,0
+Q-P8E0,50,Shirt,Shirt,0
+Q-P8E0,50,Shirt,Sneaker,0
+Q-P8E0,50,Shirt,Bag,0
+Q-P8E0,50,Shirt,Ankle boot,0
+Q-P8E0,50,Sneaker,T-shirt/top,0
+Q-P8E0,50,Sneaker,Trouser,1000
+Q-P8E0,50,Sneaker,Pullover,0
+Q-P8E0,50,Sneaker,Dress,0
+Q-P8E0,50,Sneaker,Coat,0
+Q-P8E0,50,Sneaker,Sandal,0
+Q-P8E0,50,Sneaker,Shirt,0
+Q-P8E0,50,Sneaker,Sneaker,0
+Q-P8E0,50,Sneaker,Bag,0
+Q-P8E0,50,Sneaker,Ankle boot,0
+Q-P8E0,50,Bag,T-shirt/top,0
+Q-P8E0,50,Bag,Trouser,1000
+Q-P8E0,50,Bag,Pullover,0
+Q-P8E0,50,Bag,Dress,0
+Q-P8E0,50,Bag,Coat,0
+Q-P8E0,50,Bag,Sandal,0
+Q-P8E0,50,Bag,Shirt,0
+Q-P8E0,50,Bag,Sneaker,0
+Q-P8E0,50,Bag,Bag,0
+Q-P8E0,50,Bag,Ankle boot,0
+Q-P8E0,50,Ankle boot,T-shirt/top,0
+Q-P8E0,50,Ankle boot,Trouser,1000
+Q-P8E0,50,Ankle boot,Pullover,0
+Q-P8E0,50,Ankle boot,Dress,0
+Q-P8E0,50,Ankle boot,Coat,0
+Q-P8E0,50,Ankle boot,Sandal,0
+Q-P8E0,50,Ankle boot,Shirt,0
+Q-P8E0,50,Ankle boot,Sneaker,0
+Q-P8E0,50,Ankle boot,Bag,0
+Q-P8E0,50,Ankle boot,Ankle boot,0
+Q-P8E1,50,T-shirt/top,T-shirt/top,0
+Q-P8E1,50,T-shirt/top,Trouser,2
+Q-P8E1,50,T-shirt/top,Pullover,3
+Q-P8E1,50,T-shirt/top,Dress,0
+Q-P8E1,50,T-shirt/top,Coat,657
+Q-P8E1,50,T-shirt/top,Sandal,0
+Q-P8E1,50,T-shirt/top,Shirt,301
+Q-P8E1,50,T-shirt/top,Sneaker,37
+Q-P8E1,50,T-shirt/top,Bag,0
+Q-P8E1,50,T-shirt/top,Ankle boot,0
+Q-P8E1,50,Trouser,T-shirt/top,0
+Q-P8E1,50,Trouser,Trouser,0
+Q-P8E1,50,Trouser,Pullover,1
+Q-P8E1,50,Trouser,Dress,1
+Q-P8E1,50,Trouser,Coat,43
+Q-P8E1,50,Trouser,Sandal,0
+Q-P8E1,50,Trouser,Shirt,766
+Q-P8E1,50,Trouser,Sneaker,189
+Q-P8E1,50,Trouser,Bag,0
+Q-P8E1,50,Trouser,Ankle boot,0
+Q-P8E1,50,Pullover,T-shirt/top,0
+Q-P8E1,50,Pullover,Trouser,10
+Q-P8E1,50,Pullover,Pullover,15
+Q-P8E1,50,Pullover,Dress,2
+Q-P8E1,50,Pullover,Coat,611
+Q-P8E1,50,Pullover,Sandal,0
+Q-P8E1,50,Pullover,Shirt,153
+Q-P8E1,50,Pullover,Sneaker,209
+Q-P8E1,50,Pullover,Bag,0
+Q-P8E1,50,Pullover,Ankle boot,0
+Q-P8E1,50,Dress,T-shirt/top,0
+Q-P8E1,50,Dress,Trouser,2
+Q-P8E1,50,Dress,Pullover,0
+Q-P8E1,50,Dress,Dress,0
+Q-P8E1,50,Dress,Coat,243
+Q-P8E1,50,Dress,Sandal,0
+Q-P8E1,50,Dress,Shirt,691
+Q-P8E1,50,Dress,Sneaker,64
+Q-P8E1,50,Dress,Bag,0
+Q-P8E1,50,Dress,Ankle boot,0
+Q-P8E1,50,Coat,T-shirt/top,0
+Q-P8E1,50,Coat,Trouser,0
+Q-P8E1,50,Coat,Pullover,9
+Q-P8E1,50,Coat,Dress,0
+Q-P8E1,50,Coat,Coat,518
+Q-P8E1,50,Coat,Sandal,0
+Q-P8E1,50,Coat,Shirt,241
+Q-P8E1,50,Coat,Sneaker,232
+Q-P8E1,50,Coat,Bag,0
+Q-P8E1,50,Coat,Ankle boot,0
+Q-P8E1,50,Sandal,T-shirt/top,0
+Q-P8E1,50,Sandal,Trouser,6
+Q-P8E1,50,Sandal,Pullover,0
+Q-P8E1,50,Sandal,Dress,5
+Q-P8E1,50,Sandal,Coat,349
+Q-P8E1,50,Sandal,Sandal,0
+Q-P8E1,50,Sandal,Shirt,268
+Q-P8E1,50,Sandal,Sneaker,371
+Q-P8E1,50,Sandal,Bag,1
+Q-P8E1,50,Sandal,Ankle boot,0
+Q-P8E1,50,Shirt,T-shirt/top,0
+Q-P8E1,50,Shirt,Trouser,3
+Q-P8E1,50,Shirt,Pullover,13
+Q-P8E1,50,Shirt,Dress,0
+Q-P8E1,50,Shirt,Coat,588
+Q-P8E1,50,Shirt,Sandal,0
+Q-P8E1,50,Shirt,Shirt,259
+Q-P8E1,50,Shirt,Sneaker,137
+Q-P8E1,50,Shirt,Bag,0
+Q-P8E1,50,Shirt,Ankle boot,0
+Q-P8E1,50,Sneaker,T-shirt/top,0
+Q-P8E1,50,Sneaker,Trouser,210
+Q-P8E1,50,Sneaker,Pullover,1
+Q-P8E1,50,Sneaker,Dress,4
+Q-P8E1,50,Sneaker,Coat,278
+Q-P8E1,50,Sneaker,Sandal,0
+Q-P8E1,50,Sneaker,Shirt,319
+Q-P8E1,50,Sneaker,Sneaker,188
+Q-P8E1,50,Sneaker,Bag,0
+Q-P8E1,50,Sneaker,Ankle boot,0
+Q-P8E1,50,Bag,T-shirt/top,0
+Q-P8E1,50,Bag,Trouser,12
+Q-P8E1,50,Bag,Pullover,8
+Q-P8E1,50,Bag,Dress,14
+Q-P8E1,50,Bag,Coat,557
+Q-P8E1,50,Bag,Sandal,0
+Q-P8E1,50,Bag,Shirt,314
+Q-P8E1,50,Bag,Sneaker,90
+Q-P8E1,50,Bag,Bag,5
+Q-P8E1,50,Bag,Ankle boot,0
+Q-P8E1,50,Ankle boot,T-shirt/top,0
+Q-P8E1,50,Ankle boot,Trouser,2
+Q-P8E1,50,Ankle boot,Pullover,0
+Q-P8E1,50,Ankle boot,Dress,0
+Q-P8E1,50,Ankle boot,Coat,119
+Q-P8E1,50,Ankle boot,Sandal,0
+Q-P8E1,50,Ankle boot,Shirt,794
+Q-P8E1,50,Ankle boot,Sneaker,85
+Q-P8E1,50,Ankle boot,Bag,0
+Q-P8E1,50,Ankle boot,Ankle boot,0
+Q-P8E2,50,T-shirt/top,T-shirt/top,0
+Q-P8E2,50,T-shirt/top,Trouser,0
+Q-P8E2,50,T-shirt/top,Pullover,162
+Q-P8E2,50,T-shirt/top,Dress,387
+Q-P8E2,50,T-shirt/top,Coat,5
+Q-P8E2,50,T-shirt/top,Sandal,0
+Q-P8E2,50,T-shirt/top,Shirt,29
+Q-P8E2,50,T-shirt/top,Sneaker,142
+Q-P8E2,50,T-shirt/top,Bag,24
+Q-P8E2,50,T-shirt/top,Ankle boot,251
+Q-P8E2,50,Trouser,T-shirt/top,0
+Q-P8E2,50,Trouser,Trouser,0
+Q-P8E2,50,Trouser,Pullover,6
+Q-P8E2,50,Trouser,Dress,842
+Q-P8E2,50,Trouser,Coat,0
+Q-P8E2,50,Trouser,Sandal,0
+Q-P8E2,50,Trouser,Shirt,1
+Q-P8E2,50,Trouser,Sneaker,134
+Q-P8E2,50,Trouser,Bag,1
+Q-P8E2,50,Trouser,Ankle boot,16
+Q-P8E2,50,Pullover,T-shirt/top,0
+Q-P8E2,50,Pullover,Trouser,0
+Q-P8E2,50,Pullover,Pullover,358
+Q-P8E2,50,Pullover,Dress,489
+Q-P8E2,50,Pullover,Coat,4
+Q-P8E2,50,Pullover,Sandal,0
+Q-P8E2,50,Pullover,Shirt,12
+Q-P8E2,50,Pullover,Sneaker,69
+Q-P8E2,50,Pullover,Bag,10
+Q-P8E2,50,Pullover,Ankle boot,58
+Q-P8E2,50,Dress,T-shirt/top,0
+Q-P8E2,50,Dress,Trouser,0
+Q-P8E2,50,Dress,Pullover,39
+Q-P8E2,50,Dress,Dress,668
+Q-P8E2,50,Dress,Coat,0
+Q-P8E2,50,Dress,Sandal,0
+Q-P8E2,50,Dress,Shirt,43
+Q-P8E2,50,Dress,Sneaker,175
+Q-P8E2,50,Dress,Bag,10
+Q-P8E2,50,Dress,Ankle boot,65
+Q-P8E2,50,Coat,T-shirt/top,0
+Q-P8E2,50,Coat,Trouser,0
+Q-P8E2,50,Coat,Pullover,356
+Q-P8E2,50,Coat,Dress,511
+Q-P8E2,50,Coat,Coat,2
+Q-P8E2,50,Coat,Sandal,0
+Q-P8E2,50,Coat,Shirt,16
+Q-P8E2,50,Coat,Sneaker,67
+Q-P8E2,50,Coat,Bag,1
+Q-P8E2,50,Coat,Ankle boot,47
+Q-P8E2,50,Sandal,T-shirt/top,0
+Q-P8E2,50,Sandal,Trouser,0
+Q-P8E2,50,Sandal,Pullover,47
+Q-P8E2,50,Sandal,Dress,666
+Q-P8E2,50,Sandal,Coat,0
+Q-P8E2,50,Sandal,Sandal,0
+Q-P8E2,50,Sandal,Shirt,16
+Q-P8E2,50,Sandal,Sneaker,252
+Q-P8E2,50,Sandal,Bag,13
+Q-P8E2,50,Sandal,Ankle boot,6
+Q-P8E2,50,Shirt,T-shirt/top,0
+Q-P8E2,50,Shirt,Trouser,0
+Q-P8E2,50,Shirt,Pullover,260
+Q-P8E2,50,Shirt,Dress,485
+Q-P8E2,50,Shirt,Coat,2
+Q-P8E2,50,Shirt,Sandal,0
+Q-P8E2,50,Shirt,Shirt,12
+Q-P8E2,50,Shirt,Sneaker,134
+Q-P8E2,50,Shirt,Bag,4
+Q-P8E2,50,Shirt,Ankle boot,103
+Q-P8E2,50,Sneaker,T-shirt/top,0
+Q-P8E2,50,Sneaker,Trouser,0
+Q-P8E2,50,Sneaker,Pullover,75
+Q-P8E2,50,Sneaker,Dress,771
+Q-P8E2,50,Sneaker,Coat,0
+Q-P8E2,50,Sneaker,Sandal,0
+Q-P8E2,50,Sneaker,Shirt,15
+Q-P8E2,50,Sneaker,Sneaker,129
+Q-P8E2,50,Sneaker,Bag,3
+Q-P8E2,50,Sneaker,Ankle boot,7
+Q-P8E2,50,Bag,T-shirt/top,0
+Q-P8E2,50,Bag,Trouser,0
+Q-P8E2,50,Bag,Pullover,143
+Q-P8E2,50,Bag,Dress,775
+Q-P8E2,50,Bag,Coat,0
+Q-P8E2,50,Bag,Sandal,0
+Q-P8E2,50,Bag,Shirt,5
+Q-P8E2,50,Bag,Sneaker,30
+Q-P8E2,50,Bag,Bag,25
+Q-P8E2,50,Bag,Ankle boot,22
+Q-P8E2,50,Ankle boot,T-shirt/top,0
+Q-P8E2,50,Ankle boot,Trouser,0
+Q-P8E2,50,Ankle boot,Pullover,20
+Q-P8E2,50,Ankle boot,Dress,602
+Q-P8E2,50,Ankle boot,Coat,1
+Q-P8E2,50,Ankle boot,Sandal,0
+Q-P8E2,50,Ankle boot,Shirt,193
+Q-P8E2,50,Ankle boot,Sneaker,177
+Q-P8E2,50,Ankle boot,Bag,0
+Q-P8E2,50,Ankle boot,Ankle boot,7
+O12L8,50,T-shirt/top,T-shirt/top,912
+O12L8,50,T-shirt/top,Trouser,1
+O12L8,50,T-shirt/top,Pullover,13
+O12L8,50,T-shirt/top,Dress,9
+O12L8,50,T-shirt/top,Coat,2
+O12L8,50,T-shirt/top,Sandal,2
+O12L8,50,T-shirt/top,Shirt,53
+O12L8,50,T-shirt/top,Sneaker,1
+O12L8,50,T-shirt/top,Bag,7
+O12L8,50,T-shirt/top,Ankle boot,0
+O12L8,50,Trouser,T-shirt/top,3
+O12L8,50,Trouser,Trouser,987
+O12L8,50,Trouser,Pullover,0
+O12L8,50,Trouser,Dress,5
+O12L8,50,Trouser,Coat,1
+O12L8,50,Trouser,Sandal,0
+O12L8,50,Trouser,Shirt,1
+O12L8,50,Trouser,Sneaker,0
+O12L8,50,Trouser,Bag,3
+O12L8,50,Trouser,Ankle boot,0
+O12L8,50,Pullover,T-shirt/top,44
+O12L8,50,Pullover,Trouser,2
+O12L8,50,Pullover,Pullover,863
+O12L8,50,Pullover,Dress,10
+O12L8,50,Pullover,Coat,31
+O12L8,50,Pullover,Sandal,0
+O12L8,50,Pullover,Shirt,48
+O12L8,50,Pullover,Sneaker,0
+O12L8,50,Pullover,Bag,2
+O12L8,50,Pullover,Ankle boot,0
+O12L8,50,Dress,T-shirt/top,56
+O12L8,50,Dress,Trouser,35
+O12L8,50,Dress,Pullover,22
+O12L8,50,Dress,Dress,852
+O12L8,50,Dress,Coat,9
+O12L8,50,Dress,Sandal,0
+O12L8,50,Dress,Shirt,22
+O12L8,50,Dress,Sneaker,0
+O12L8,50,Dress,Bag,4
+O12L8,50,Dress,Ankle boot,0
+O12L8,50,Coat,T-shirt/top,15
+O12L8,50,Coat,Trouser,5
+O12L8,50,Coat,Pullover,167
+O12L8,50,Coat,Dress,61
+O12L8,50,Coat,Coat,715
+O12L8,50,Coat,Sandal,0
+O12L8,50,Coat,Shirt,35
+O12L8,50,Coat,Sneaker,0
+O12L8,50,Coat,Bag,2
+O12L8,50,Coat,Ankle boot,0
+O12L8,50,Sandal,T-shirt/top,0
+O12L8,50,Sandal,Trouser,0
+O12L8,50,Sandal,Pullover,0
+O12L8,50,Sandal,Dress,0
+O12L8,50,Sandal,Coat,0
+O12L8,50,Sandal,Sandal,985
+O12L8,50,Sandal,Shirt,0
+O12L8,50,Sandal,Sneaker,12
+O12L8,50,Sandal,Bag,0
+O12L8,50,Sandal,Ankle boot,3
+O12L8,50,Shirt,T-shirt/top,161
+O12L8,50,Shirt,Trouser,5
+O12L8,50,Shirt,Pullover,99
+O12L8,50,Shirt,Dress,22
+O12L8,50,Shirt,Coat,77
+O12L8,50,Shirt,Sandal,0
+O12L8,50,Shirt,Shirt,625
+O12L8,50,Shirt,Sneaker,0
+O12L8,50,Shirt,Bag,11
+O12L8,50,Shirt,Ankle boot,0
+O12L8,50,Sneaker,T-shirt/top,0
+O12L8,50,Sneaker,Trouser,0
+O12L8,50,Sneaker,Pullover,1
+O12L8,50,Sneaker,Dress,1
+O12L8,50,Sneaker,Coat,0
+O12L8,50,Sneaker,Sandal,20
+O12L8,50,Sneaker,Shirt,0
+O12L8,50,Sneaker,Sneaker,965
+O12L8,50,Sneaker,Bag,0
+O12L8,50,Sneaker,Ankle boot,13
+O12L8,50,Bag,T-shirt/top,6
+O12L8,50,Bag,Trouser,2
+O12L8,50,Bag,Pullover,3
+O12L8,50,Bag,Dress,3
+O12L8,50,Bag,Coat,2
+O12L8,50,Bag,Sandal,1
+O12L8,50,Bag,Shirt,0
+O12L8,50,Bag,Sneaker,1
+O12L8,50,Bag,Bag,982
+O12L8,50,Bag,Ankle boot,0
+O12L8,50,Ankle boot,T-shirt/top,1
+O12L8,50,Ankle boot,Trouser,0
+O12L8,50,Ankle boot,Pullover,0
+O12L8,50,Ankle boot,Dress,1
+O12L8,50,Ankle boot,Coat,0
+O12L8,50,Ankle boot,Sandal,11
+O12L8,50,Ankle boot,Shirt,0
+O12L8,50,Ankle boot,Sneaker,52
+O12L8,50,Ankle boot,Bag,1
+O12L8,50,Ankle boot,Ankle boot,934
+O12L12,50,T-shirt/top,T-shirt/top,906
+O12L12,50,T-shirt/top,Trouser,1
+O12L12,50,T-shirt/top,Pullover,22
+O12L12,50,T-shirt/top,Dress,10
+O12L12,50,T-shirt/top,Coat,3
+O12L12,50,T-shirt/top,Sandal,1
+O12L12,50,T-shirt/top,Shirt,52
+O12L12,50,T-shirt/top,Sneaker,0
+O12L12,50,T-shirt/top,Bag,5
+O12L12,50,T-shirt/top,Ankle boot,0
+O12L12,50,Trouser,T-shirt/top,7
+O12L12,50,Trouser,Trouser,979
+O12L12,50,Trouser,Pullover,0
+O12L12,50,Trouser,Dress,8
+O12L12,50,Trouser,Coat,2
+O12L12,50,Trouser,Sandal,0
+O12L12,50,Trouser,Shirt,2
+O12L12,50,Trouser,Sneaker,0
+O12L12,50,Trouser,Bag,2
+O12L12,50,Trouser,Ankle boot,0
+O12L12,50,Pullover,T-shirt/top,27
+O12L12,50,Pullover,Trouser,1
+O12L12,50,Pullover,Pullover,901
+O12L12,50,Pullover,Dress,9
+O12L12,50,Pullover,Coat,33
+O12L12,50,Pullover,Sandal,0
+O12L12,50,Pullover,Shirt,27
+O12L12,50,Pullover,Sneaker,0
+O12L12,50,Pullover,Bag,2
+O12L12,50,Pullover,Ankle boot,0
+O12L12,50,Dress,T-shirt/top,41
+O12L12,50,Dress,Trouser,10
+O12L12,50,Dress,Pullover,16
+O12L12,50,Dress,Dress,900
+O12L12,50,Dress,Coat,16
+O12L12,50,Dress,Sandal,0
+O12L12,50,Dress,Shirt,16
+O12L12,50,Dress,Sneaker,0
+O12L12,50,Dress,Bag,1
+O12L12,50,Dress,Ankle boot,0
+O12L12,50,Coat,T-shirt/top,10
+O12L12,50,Coat,Trouser,1
+O12L12,50,Coat,Pullover,143
+O12L12,50,Coat,Dress,34
+O12L12,50,Coat,Coat,772
+O12L12,50,Coat,Sandal,0
+O12L12,50,Coat,Shirt,39
+O12L12,50,Coat,Sneaker,0
+O12L12,50,Coat,Bag,1
+O12L12,50,Coat,Ankle boot,0
+O12L12,50,Sandal,T-shirt/top,1
+O12L12,50,Sandal,Trouser,0
+O12L12,50,Sandal,Pullover,0
+O12L12,50,Sandal,Dress,0
+O12L12,50,Sandal,Coat,0
+O12L12,50,Sandal,Sandal,961
+O12L12,50,Sandal,Shirt,0
+O12L12,50,Sandal,Sneaker,24
+O12L12,50,Sandal,Bag,2
+O12L12,50,Sandal,Ankle boot,12
+O12L12,50,Shirt,T-shirt/top,164
+O12L12,50,Shirt,Trouser,2
+O12L12,50,Shirt,Pullover,120
+O12L12,50,Shirt,Dress,21
+O12L12,50,Shirt,Coat,68
+O12L12,50,Shirt,Sandal,0
+O12L12,50,Shirt,Shirt,612
+O12L12,50,Shirt,Sneaker,0
+O12L12,50,Shirt,Bag,13
+O12L12,50,Shirt,Ankle boot,0
+O12L12,50,Sneaker,T-shirt/top,0
+O12L12,50,Sneaker,Trouser,0
+O12L12,50,Sneaker,Pullover,0
+O12L12,50,Sneaker,Dress,0
+O12L12,50,Sneaker,Coat,0
+O12L12,50,Sneaker,Sandal,7
+O12L12,50,Sneaker,Shirt,0
+O12L12,50,Sneaker,Sneaker,980
+O12L12,50,Sneaker,Bag,0
+O12L12,50,Sneaker,Ankle boot,13
+O12L12,50,Bag,T-shirt/top,6
+O12L12,50,Bag,Trouser,3
+O12L12,50,Bag,Pullover,7
+O12L12,50,Bag,Dress,5
+O12L12,50,Bag,Coat,0
+O12L12,50,Bag,Sandal,1
+O12L12,50,Bag,Shirt,3
+O12L12,50,Bag,Sneaker,3
+O12L12,50,Bag,Bag,972
+O12L12,50,Bag,Ankle boot,0
+O12L12,50,Ankle boot,T-shirt/top,0
+O12L12,50,Ankle boot,Trouser,0
+O12L12,50,Ankle boot,Pullover,0
+O12L12,50,Ankle boot,Dress,0
+O12L12,50,Ankle boot,Coat,0
+O12L12,50,Ankle boot,Sandal,8
+O12L12,50,Ankle boot,Shirt,1
+O12L12,50,Ankle boot,Sneaker,60
+O12L12,50,Ankle boot,Bag,0
+O12L12,50,Ankle boot,Ankle boot,931
+O12L10,50,T-shirt/top,T-shirt/top,905
+O12L10,50,T-shirt/top,Trouser,1
+O12L10,50,T-shirt/top,Pullover,20
+O12L10,50,T-shirt/top,Dress,20
+O12L10,50,T-shirt/top,Coat,2
+O12L10,50,T-shirt/top,Sandal,1
+O12L10,50,T-shirt/top,Shirt,46
+O12L10,50,T-shirt/top,Sneaker,0
+O12L10,50,T-shirt/top,Bag,5
+O12L10,50,T-shirt/top,Ankle boot,0
+O12L10,50,Trouser,T-shirt/top,3
+O12L10,50,Trouser,Trouser,983
+O12L10,50,Trouser,Pullover,1
+O12L10,50,Trouser,Dress,10
+O12L10,50,Trouser,Coat,1
+O12L10,50,Trouser,Sandal,0
+O12L10,50,Trouser,Shirt,1
+O12L10,50,Trouser,Sneaker,0
+O12L10,50,Trouser,Bag,1
+O12L10,50,Trouser,Ankle boot,0
+O12L10,50,Pullover,T-shirt/top,36
+O12L10,50,Pullover,Trouser,0
+O12L10,50,Pullover,Pullover,905
+O12L10,50,Pullover,Dress,11
+O12L10,50,Pullover,Coat,28
+O12L10,50,Pullover,Sandal,0
+O12L10,50,Pullover,Shirt,20
+O12L10,50,Pullover,Sneaker,0
+O12L10,50,Pullover,Bag,0
+O12L10,50,Pullover,Ankle boot,0
+O12L10,50,Dress,T-shirt/top,26
+O12L10,50,Dress,Trouser,25
+O12L10,50,Dress,Pullover,12
+O12L10,50,Dress,Dress,923
+O12L10,50,Dress,Coat,7
+O12L10,50,Dress,Sandal,0
+O12L10,50,Dress,Shirt,6
+O12L10,50,Dress,Sneaker,0
+O12L10,50,Dress,Bag,1
+O12L10,50,Dress,Ankle boot,0
+O12L10,50,Coat,T-shirt/top,9
+O12L10,50,Coat,Trouser,1
+O12L10,50,Coat,Pullover,175
+O12L10,50,Coat,Dress,63
+O12L10,50,Coat,Coat,717
+O12L10,50,Coat,Sandal,0
+O12L10,50,Coat,Shirt,35
+O12L10,50,Coat,Sneaker,0
+O12L10,50,Coat,Bag,0
+O12L10,50,Coat,Ankle boot,0
+O12L10,50,Sandal,T-shirt/top,0
+O12L10,50,Sandal,Trouser,1
+O12L10,50,Sandal,Pullover,0
+O12L10,50,Sandal,Dress,0
+O12L10,50,Sandal,Coat,0
+O12L10,50,Sandal,Sandal,981
+O12L10,50,Sandal,Shirt,0
+O12L10,50,Sandal,Sneaker,16
+O12L10,50,Sandal,Bag,0
+O12L10,50,Sandal,Ankle boot,2
+O12L10,50,Shirt,T-shirt/top,169
+O12L10,50,Shirt,Trouser,3
+O12L10,50,Shirt,Pullover,136
+O12L10,50,Shirt,Dress,51
+O12L10,50,Shirt,Coat,77
+O12L10,50,Shirt,Sandal,1
+O12L10,50,Shirt,Shirt,560
+O12L10,50,Shirt,Sneaker,0
+O12L10,50,Shirt,Bag,3
+O12L10,50,Shirt,Ankle boot,0
+O12L10,50,Sneaker,T-shirt/top,0
+O12L10,50,Sneaker,Trouser,0
+O12L10,50,Sneaker,Pullover,0
+O12L10,50,Sneaker,Dress,0
+O12L10,50,Sneaker,Coat,0
+O12L10,50,Sneaker,Sandal,15
+O12L10,50,Sneaker,Shirt,0
+O12L10,50,Sneaker,Sneaker,975
+O12L10,50,Sneaker,Bag,1
+O12L10,50,Sneaker,Ankle boot,9
+O12L10,50,Bag,T-shirt/top,12
+O12L10,50,Bag,Trouser,1
+O12L10,50,Bag,Pullover,7
+O12L10,50,Bag,Dress,8
+O12L10,50,Bag,Coat,1
+O12L10,50,Bag,Sandal,6
+O12L10,50,Bag,Shirt,1
+O12L10,50,Bag,Sneaker,4
+O12L10,50,Bag,Bag,960
+O12L10,50,Bag,Ankle boot,0
+O12L10,50,Ankle boot,T-shirt/top,1
+O12L10,50,Ankle boot,Trouser,0
+O12L10,50,Ankle boot,Pullover,0
+O12L10,50,Ankle boot,Dress,0
+O12L10,50,Ankle boot,Coat,0
+O12L10,50,Ankle boot,Sandal,19
+O12L10,50,Ankle boot,Shirt,0
+O12L10,50,Ankle boot,Sneaker,51
+O12L10,50,Ankle boot,Bag,1
+O12L10,50,Ankle boot,Ankle boot,928
+O10L10,50,T-shirt/top,T-shirt/top,887
+O10L10,50,T-shirt/top,Trouser,1
+O10L10,50,T-shirt/top,Pullover,21
+O10L10,50,T-shirt/top,Dress,21
+O10L10,50,T-shirt/top,Coat,1
+O10L10,50,T-shirt/top,Sandal,2
+O10L10,50,T-shirt/top,Shirt,60
+O10L10,50,T-shirt/top,Sneaker,0
+O10L10,50,T-shirt/top,Bag,7
+O10L10,50,T-shirt/top,Ankle boot,0
+O10L10,50,Trouser,T-shirt/top,8
+O10L10,50,Trouser,Trouser,971
+O10L10,50,Trouser,Pullover,0
+O10L10,50,Trouser,Dress,13
+O10L10,50,Trouser,Coat,3
+O10L10,50,Trouser,Sandal,0
+O10L10,50,Trouser,Shirt,3
+O10L10,50,Trouser,Sneaker,0
+O10L10,50,Trouser,Bag,2
+O10L10,50,Trouser,Ankle boot,0
+O10L10,50,Pullover,T-shirt/top,24
+O10L10,50,Pullover,Trouser,2
+O10L10,50,Pullover,Pullover,867
+O10L10,50,Pullover,Dress,12
+O10L10,50,Pullover,Coat,48
+O10L10,50,Pullover,Sandal,0
+O10L10,50,Pullover,Shirt,47
+O10L10,50,Pullover,Sneaker,0
+O10L10,50,Pullover,Bag,0
+O10L10,50,Pullover,Ankle boot,0
+O10L10,50,Dress,T-shirt/top,60
+O10L10,50,Dress,Trouser,9
+O10L10,50,Dress,Pullover,13
+O10L10,50,Dress,Dress,880
+O10L10,50,Dress,Coat,14
+O10L10,50,Dress,Sandal,0
+O10L10,50,Dress,Shirt,21
+O10L10,50,Dress,Sneaker,0
+O10L10,50,Dress,Bag,3
+O10L10,50,Dress,Ankle boot,0
+O10L10,50,Coat,T-shirt/top,1
+O10L10,50,Coat,Trouser,1
+O10L10,50,Coat,Pullover,143
+O10L10,50,Coat,Dress,46
+O10L10,50,Coat,Coat,769
+O10L10,50,Coat,Sandal,0
+O10L10,50,Coat,Shirt,39
+O10L10,50,Coat,Sneaker,0
+O10L10,50,Coat,Bag,1
+O10L10,50,Coat,Ankle boot,0
+O10L10,50,Sandal,T-shirt/top,0
+O10L10,50,Sandal,Trouser,0
+O10L10,50,Sandal,Pullover,0
+O10L10,50,Sandal,Dress,1
+O10L10,50,Sandal,Coat,0
+O10L10,50,Sandal,Sandal,971
+O10L10,50,Sandal,Shirt,0
+O10L10,50,Sandal,Sneaker,21
+O10L10,50,Sandal,Bag,0
+O10L10,50,Sandal,Ankle boot,7
+O10L10,50,Shirt,T-shirt/top,200
+O10L10,50,Shirt,Trouser,2
+O10L10,50,Shirt,Pullover,106
+O10L10,50,Shirt,Dress,27
+O10L10,50,Shirt,Coat,83
+O10L10,50,Shirt,Sandal,1
+O10L10,50,Shirt,Shirt,570
+O10L10,50,Shirt,Sneaker,0
+O10L10,50,Shirt,Bag,11
+O10L10,50,Shirt,Ankle boot,0
+O10L10,50,Sneaker,T-shirt/top,0
+O10L10,50,Sneaker,Trouser,0
+O10L10,50,Sneaker,Pullover,0
+O10L10,50,Sneaker,Dress,0
+O10L10,50,Sneaker,Coat,0
+O10L10,50,Sneaker,Sandal,24
+O10L10,50,Sneaker,Shirt,0
+O10L10,50,Sneaker,Sneaker,953
+O10L10,50,Sneaker,Bag,1
+O10L10,50,Sneaker,Ankle boot,22
+O10L10,50,Bag,T-shirt/top,7
+O10L10,50,Bag,Trouser,1
+O10L10,50,Bag,Pullover,6
+O10L10,50,Bag,Dress,4
+O10L10,50,Bag,Coat,2
+O10L10,50,Bag,Sandal,2
+O10L10,50,Bag,Shirt,6
+O10L10,50,Bag,Sneaker,6
+O10L10,50,Bag,Bag,966
+O10L10,50,Bag,Ankle boot,0
+O10L10,50,Ankle boot,T-shirt/top,1
+O10L10,50,Ankle boot,Trouser,0
+O10L10,50,Ankle boot,Pullover,0
+O10L10,50,Ankle boot,Dress,0
+O10L10,50,Ankle boot,Coat,0
+O10L10,50,Ankle boot,Sandal,11
+O10L10,50,Ankle boot,Shirt,0
+O10L10,50,Ankle boot,Sneaker,63
+O10L10,50,Ankle boot,Bag,0
+O10L10,50,Ankle boot,Ankle boot,925

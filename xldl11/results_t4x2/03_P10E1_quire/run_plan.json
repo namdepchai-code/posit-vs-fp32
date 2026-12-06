@@ -1,0 +1,31 @@
+{
+  "variants": [
+    "P10E1",
+    "Q-P10E1"
+  ],
+  "requested_epochs": 50,
+  "selected_epochs": 50,
+  "hours": 6.0,
+  "gpus": 2,
+  "forecasts": [
+    {
+      "variant": "P10E1",
+      "gpus": 2,
+      "seconds_per_epoch": 14.343496606000002,
+      "projected_hours_50": 0.19921523063888893,
+      "projected_hours_100": 0.39843046127777787
+    },
+    {
+      "variant": "Q-P10E1",
+      "gpus": 2,
+      "seconds_per_epoch": 18.52282975600002,
+      "projected_hours_50": 0.25726152438888916,
+      "projected_hours_100": 0.5145230487777783
+    }
+  ],
+  "state": "complete",
+  "completed_epochs": {
+    "P10E1": 50,
+    "Q-P10E1": 50
+  }
+}

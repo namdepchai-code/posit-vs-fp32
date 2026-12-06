@@ -1,0 +1,39 @@
+{
+  "profile": "slides",
+  "epochs": 70,
+  "train_batch": 128,
+  "infer_bench_batch": 1,
+  "limits": [
+    null,
+    null,
+    null
+  ],
+  "full_split": [
+    45000,
+    5000,
+    10000
+  ],
+  "dataset_kind": "ImageFolder · test có nhãn riêng",
+  "dataset_id": "cifar10",
+  "dataset_order_sha256": "da6dc68fcbeb4e2f663fab1c965d892b56c9d8e2d6e52ec8468b8bddcf3fd7e1",
+  "dataset_mount": "datasets/swaroopkml/cifar10-pngs-in-folders/cifar10",
+  "calibration_steps": 4,
+  "packed_runtime": true,
+  "benchmark": [
+    30,
+    100,
+    3
+  ],
+  "num_workers": 2,
+  "optimizer": "SGD",
+  "lr": 0.1,
+  "lr_decay": 0.1,
+  "lr_milestones": [
+    14,
+    35,
+    58
+  ],
+  "momentum": 0.9,
+  "weight_decay": 0.0005,
+  "recipe_version": 3
+}

@@ -1,0 +1,29 @@
+# Python, Jupyter and local environments
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.ruff_cache/
+.pytest_cache/
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+kaggle.json
+
+# Build and locally generated outputs
+.build/
+.smoke/
+*.tmp
+*.log
+~$*
+Thumbs.db
+.DS_Store
+/xldl11/data/*.gz
+/xldl11/positnn_runs/
+/xldl11/positnn_report/
+/xldl11/positnn_t4x2/
+/xldl11/positnn_t4x2_report/
+/Posit_ResNet18_Full_Posit/runs/
+/Posit_ResNet18_CIFAR10_Slide_Data.zip
+/checkpoints/

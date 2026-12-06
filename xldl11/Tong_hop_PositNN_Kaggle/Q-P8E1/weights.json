@@ -1,0 +1,90 @@
+{
+  "payload": "weights_posit.bin",
+  "bits": 8,
+  "es": 1,
+  "bitorder": "little",
+  "bytes": 61706,
+  "tensors": [
+    {
+      "name": "conv1.weight",
+      "shape": [
+        6,
+        1,
+        5,
+        5
+      ],
+      "bit_offset": 0
+    },
+    {
+      "name": "conv1.bias",
+      "shape": [
+        6
+      ],
+      "bit_offset": 1200
+    },
+    {
+      "name": "conv2.weight",
+      "shape": [
+        16,
+        6,
+        5,
+        5
+      ],
+      "bit_offset": 1248
+    },
+    {
+      "name": "conv2.bias",
+      "shape": [
+        16
+      ],
+      "bit_offset": 20448
+    },
+    {
+      "name": "conv3.weight",
+      "shape": [
+        120,
+        16,
+        5,
+        5
+      ],
+      "bit_offset": 20576
+    },
+    {
+      "name": "conv3.bias",
+      "shape": [
+        120
+      ],
+      "bit_offset": 404576
+    },
+    {
+      "name": "fc1.weight",
+      "shape": [
+        84,
+        120
+      ],
+      "bit_offset": 405536
+    },
+    {
+      "name": "fc1.bias",
+      "shape": [
+        84
+      ],
+      "bit_offset": 486176
+    },
+    {
+      "name": "fc2.weight",
+      "shape": [
+        10,
+        84
+      ],
+      "bit_offset": 486848
+    },
+    {
+      "name": "fc2.bias",
+      "shape": [
+        10
+      ],
+      "bit_offset": 493568
+    }
+  ]
+}

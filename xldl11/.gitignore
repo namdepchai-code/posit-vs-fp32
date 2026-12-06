@@ -1,0 +1,11 @@
+.build/
+.smoke/
+.ruff_cache/
+__pycache__/
+.ipynb_checkpoints/
+data/*.gz
+positnn_runs/
+positnn_report/
+results/.run.lock
+results/*/latest.pt
+*.tmp

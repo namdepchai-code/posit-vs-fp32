@@ -1,0 +1,31 @@
+{
+  "variants": [
+    "O10L10",
+    "FP32"
+  ],
+  "requested_epochs": 50,
+  "selected_epochs": 50,
+  "hours": 6.0,
+  "gpus": 2,
+  "forecasts": [
+    {
+      "variant": "O10L10",
+      "gpus": 2,
+      "seconds_per_epoch": 19.552432263000014,
+      "projected_hours_50": 0.2715615592083335,
+      "projected_hours_100": 0.543123118416667
+    },
+    {
+      "variant": "FP32",
+      "gpus": 2,
+      "seconds_per_epoch": 6.619527366999989,
+      "projected_hours_50": 0.09193788009722208,
+      "projected_hours_100": 0.18387576019444415
+    }
+  ],
+  "state": "complete",
+  "completed_epochs": {
+    "O10L10": 50,
+    "FP32": 50
+  }
+}

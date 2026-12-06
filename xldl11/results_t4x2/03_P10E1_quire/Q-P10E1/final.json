@@ -1,0 +1,38 @@
+{
+  "backend": "cuda",
+  "variant": "Q-P10E1",
+  "seed": 2026,
+  "gpus": 2,
+  "train_limit": 0,
+  "test_limit": 0,
+  "train_batch": 64,
+  "test_batch": 1024,
+  "schedule": "paper_10_then_hold",
+  "epochs": 50,
+  "group": "quire",
+  "core": [
+    10,
+    1
+  ],
+  "optimizer": [
+    10,
+    1
+  ],
+  "loss": [
+    10,
+    1
+  ],
+  "quire": true,
+  "paper_accuracy_pct": 88.4,
+  "is_full_dataset": true,
+  "gpu_names": [
+    "Tesla T4",
+    "Tesla T4"
+  ],
+  "parameters": 61706,
+  "inference_parameter_bits": 10,
+  "packed_inference_bytes": 77133,
+  "packed_master_bytes": 77133,
+  "checkpoint_bytes": 602216,
+  "cupy": "14.0.1"
+}

@@ -1,0 +1,31 @@
+{
+  "variants": [
+    "P16E1",
+    "P12E1"
+  ],
+  "requested_epochs": 50,
+  "selected_epochs": 50,
+  "hours": 6.0,
+  "gpus": 2,
+  "forecasts": [
+    {
+      "variant": "P16E1",
+      "gpus": 2,
+      "seconds_per_epoch": 19.270352755999966,
+      "projected_hours_50": 0.2676437882777773,
+      "projected_hours_100": 0.5352875765555546
+    },
+    {
+      "variant": "P12E1",
+      "gpus": 2,
+      "seconds_per_epoch": 13.420265328000028,
+      "projected_hours_50": 0.1863925740000004,
+      "projected_hours_100": 0.3727851480000008
+    }
+  ],
+  "state": "complete",
+  "completed_epochs": {
+    "P16E1": 50,
+    "P12E1": 50
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "variants": [
+    "Q-P8E1",
+    "Q-P8E2"
+  ],
+  "requested_epochs": 50,
+  "selected_epochs": 50,
+  "hours": 6.0,
+  "gpus": 2,
+  "forecasts": [
+    {
+      "variant": "Q-P8E1",
+      "gpus": 2,
+      "seconds_per_epoch": 22.62739491399998,
+      "projected_hours_50": 0.31426937380555525,
+      "projected_hours_100": 0.6285387476111105
+    },
+    {
+      "variant": "Q-P8E2",
+      "gpus": 2,
+      "seconds_per_epoch": 20.041767284000002,
+      "projected_hours_50": 0.27835787894444447,
+      "projected_hours_100": 0.5567157578888889
+    }
+  ],
+  "state": "complete",
+  "completed_epochs": {
+    "Q-P8E1": 50,
+    "Q-P8E2": 50
+  }
+}

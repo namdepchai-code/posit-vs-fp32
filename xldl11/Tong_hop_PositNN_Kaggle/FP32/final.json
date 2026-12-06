@@ -1,0 +1,29 @@
+{
+  "backend": "cuda",
+  "variant": "FP32",
+  "seed": 2026,
+  "gpus": 2,
+  "train_limit": 0,
+  "test_limit": 0,
+  "train_batch": 64,
+  "test_batch": 1024,
+  "schedule": "paper_10_then_hold",
+  "epochs": 50,
+  "group": "baseline",
+  "core": null,
+  "optimizer": null,
+  "loss": null,
+  "quire": false,
+  "paper_accuracy_pct": 90.42,
+  "is_full_dataset": true,
+  "gpu_names": [
+    "Tesla T4",
+    "Tesla T4"
+  ],
+  "parameters": 61706,
+  "inference_parameter_bits": 32,
+  "packed_inference_bytes": 246824,
+  "packed_master_bytes": 246824,
+  "checkpoint_bytes": 602672,
+  "cupy": "14.0.1"
+}
